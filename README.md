@@ -2,6 +2,12 @@
 
 Landing Page oficial del proyecto académico **UTTT-GO**, desarrollado para la comunidad de la Universidad Tecnológica de Tula-Tepeji.
 
+UTTT-GO es una aplicación móvil para descubrir alimentos, comparar vendedores y realizar pedidos dentro de la comunidad universitaria de la UTTT.
+
+## Landing oficial
+
+[https://endearing-rolypoly-77d434.netlify.app/](https://endearing-rolypoly-77d434.netlify.app/)
+
 ## Descripción
 
 UTTT-GO es una aplicación móvil orientada a facilitar la compra y venta de alimentos dentro del campus UTTT.
