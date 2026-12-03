@@ -29,8 +29,8 @@
 html,
 body {
   width: 100%;
-  min-height: 100%;
-  overflow-x: hidden;
+  height: 100%;
+  overflow: hidden;
 }
 
 body {
@@ -56,18 +56,17 @@ a {
 ========================= */
 
 .landing {
-  min-height: 100vh;
-  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
 
   display: grid;
 
   grid-template-rows:
     76px
-    auto
-    auto
+    minmax(0, 1fr)
     32px;
 
-  overflow: visible;
+  overflow: hidden;
 
   background: #ffffff;
 }
@@ -196,9 +195,7 @@ a {
   position: relative;
 
   width: min(1240px, 96%);
-  height: calc(100vh - 108px);
-  height: calc(100dvh - 108px);
-  min-height: 420px;
+  height: 100%;
 
   margin: 0 auto;
 
@@ -661,142 +658,6 @@ a {
 }
 
 
-/* =========================
-   CÓMO FUNCIONA
-========================= */
-
-.how-section {
-  padding:
-    clamp(56px, 8vh, 96px)
-    6vw;
-
-  background: #ffffff;
-}
-
-.how-inner {
-  width: min(1120px, 100%);
-
-  margin: 0 auto;
-}
-
-.how-eyebrow {
-  margin-bottom: 12px;
-
-  color: var(--primary);
-
-  font-size: 10px;
-  font-weight: 800;
-
-  letter-spacing: 3px;
-
-  text-transform: uppercase;
-}
-
-.how-section h2 {
-  max-width: 720px;
-
-  margin-bottom: 14px;
-
-  color: var(--text);
-
-  font-size: clamp(28px, 3.4vw, 42px);
-  font-weight: 800;
-
-  line-height: 1.1;
-
-  letter-spacing: -1.5px;
-}
-
-.how-intro,
-.how-note {
-  max-width: 720px;
-
-  color: var(--text-soft);
-
-  font-size: clamp(12px, 1.1vw, 14px);
-
-  line-height: 1.75;
-}
-
-.how-intro {
-  margin-bottom: clamp(28px, 4vh, 44px);
-}
-
-.how-grid {
-  display: grid;
-
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-
-  gap: 18px;
-}
-
-.how-card {
-  padding: clamp(22px, 2.4vw, 30px);
-
-  border: 1px solid #f0e9e6;
-  border-top: 3px solid var(--primary);
-  border-radius: 18px;
-
-  background: #fffdfc;
-
-  box-shadow:
-    0 16px 40px rgba(34, 25, 20, 0.05);
-}
-
-.how-card h3 {
-  margin-bottom: 14px;
-
-  color: var(--primary);
-
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.how-card ul {
-  display: grid;
-
-  gap: 9px;
-
-  list-style: none;
-}
-
-.how-card li {
-  position: relative;
-
-  padding-left: 18px;
-
-  color: var(--text-soft);
-
-  font-size: clamp(11px, 1vw, 13px);
-
-  line-height: 1.6;
-}
-
-.how-card li::before {
-  content: "";
-
-  position: absolute;
-
-  left: 0;
-  top: 0.65em;
-
-  width: 6px;
-  height: 6px;
-
-  border-radius: 50%;
-
-  background: var(--primary);
-}
-
-.how-note {
-  margin-top: clamp(22px, 3vh, 32px);
-
-  padding-left: 16px;
-
-  border-left: 2px solid var(--primary);
-}
-
-
 /* =========================================================
    LAPTOP 1366 x 768
 ========================================================= */
@@ -806,8 +667,7 @@ a {
   .landing {
     grid-template-rows:
       65px
-      auto
-      auto
+      minmax(0, 1fr)
       27px;
   }
 
@@ -823,10 +683,6 @@ a {
   }
 
   .hero {
-    height: calc(100vh - 92px);
-    height: calc(100dvh - 92px);
-    min-height: 380px;
-
     border-radius: 22px;
   }
 
@@ -888,8 +744,7 @@ a {
   .landing {
     grid-template-rows:
       60px
-      auto
-      auto
+      minmax(0, 1fr)
       25px;
   }
 
@@ -922,9 +777,6 @@ a {
 
   .hero {
     width: 97%;
-    height: calc(100vh - 85px);
-    height: calc(100dvh - 85px);
-    min-height: 360px;
 
     background-position:
       67% center;
@@ -966,12 +818,6 @@ a {
     font-size: 10px;
   }
 
-  .how-grid {
-    grid-template-columns: 1fr;
-
-    gap: 14px;
-  }
-
 }
 
 
@@ -984,11 +830,12 @@ a {
   .landing {
     grid-template-rows:
       54px
-      auto
-      auto
+      minmax(0, 1fr)
       23px;
 
     min-height: 100vh;
+    height: auto;
+    overflow: visible;
   }
 
   body {
@@ -1020,9 +867,6 @@ a {
 
   .hero {
     width: 100%;
-    height: calc(100vh - 77px);
-    height: calc(100dvh - 77px);
-    min-height: 340px;
 
     border-radius: 0;
 
@@ -1113,22 +957,6 @@ a {
     width: 93%;
 
     font-size: 6px;
-  }
-
-  .how-section {
-    padding: 48px 22px;
-  }
-
-  .how-section h2 {
-    font-size: 26px;
-
-    letter-spacing: -1px;
-  }
-
-  .how-card {
-    padding: 20px;
-
-    border-radius: 14px;
   }
 
   .video-modal {
